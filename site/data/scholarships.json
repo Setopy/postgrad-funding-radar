@@ -3,6 +3,54 @@
  "channel": "https://whatsapp.com/channel/0029VbDYQnI6BIEkiEFVW30o",
  "posts": [
   {
+   "date": "2026-12-16",
+   "title": "GroundwatCh Erasmus Mundus Master 2027-2029",
+   "provider": "IST Lisbon, IHE Delft & TU Dresden",
+   "destination": "Portugal, Netherlands & Germany",
+   "level": "Master's",
+   "funding": "Full tuition + EUR 1,400/month + insurance",
+   "eligible": "Earth, water or engineering graduates",
+   "deadline": "2027-01-03",
+   "deadline_note": "Non-EU/EEA (7 Feb EU/EEA)",
+   "verified_on": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "ILSPSD Erasmus Mundus Master 2027-2029",
+   "provider": "Glasgow, ULB, NOVA Lisbon & Tartu",
+   "destination": "UK, Belgium, Portugal & Estonia",
+   "level": "Master's",
+   "funding": "Full tuition + EUR 1,400/month stipend",
+   "eligible": "Law, politics or IR graduates",
+   "deadline": "2027-01-04",
+   "deadline_note": "EMJM scholarship deadline",
+   "verified_on": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "FIPDes Erasmus Mundus Master 2027-2029",
+   "provider": "AgroParisTech, TU Dublin, UNINA & Lund",
+   "destination": "France, Ireland, Italy & Sweden",
+   "level": "Master's",
+   "funding": "Full tuition + EUR 1,400/month (24m)",
+   "eligible": "Food, bio or chemistry graduates",
+   "deadline": "2027-01-25",
+   "deadline_note": "First round (with EMJM)",
+   "verified_on": "2026-12-16"
+  },
+  {
+   "date": "2026-12-16",
+   "title": "GLOBAL COOP Erasmus Mundus Master 2027-2029",
+   "provider": "Sorbonne, Siena, UNICAMP & Partners",
+   "destination": "France, Italy & Latin America",
+   "level": "Master's",
+   "funding": "Full tuition + EUR 1,400/month + insurance",
+   "eligible": "Economics or quantitative graduates",
+   "deadline": "2027-01-27",
+   "deadline_note": "Closes 13:00 Paris time",
+   "verified_on": "2026-12-16"
+  },
+  {
    "date": "2026-12-15",
    "title": "Oxford Postdoctoral Research Associate in Geometric Group Theory 2027",
    "provider": "Mathematical Institute, University of Oxford",
