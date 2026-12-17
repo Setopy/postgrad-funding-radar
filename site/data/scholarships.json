@@ -3,6 +3,54 @@
  "channel": "https://whatsapp.com/channel/0029VbDYQnI6BIEkiEFVW30o",
  "posts": [
   {
+   "date": "2026-12-17",
+   "title": "CAS-ANSO Scholarship 2027",
+   "provider": "CAS, ANSO, USTC & UCAS",
+   "destination": "China",
+   "level": "Master's & PhD",
+   "funding": "Full tuition + up to 7,000 CNY/month + travel",
+   "eligible": "Non-Chinese graduates worldwide",
+   "deadline": "2027-02-28",
+   "deadline_note": "Applicants & referees (Beijing)",
+   "verified_on": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Science@Leuven Scholarship 2027-2028",
+   "provider": "KU Leuven Faculty of Science",
+   "destination": "Belgium",
+   "level": "Master's",
+   "funding": "EUR 12,000 per academic year (up to 2 years)",
+   "eligible": "Non-Belgian science graduates",
+   "deadline": "2027-02-15",
+   "deadline_note": "Degree + scholarship registration",
+   "verified_on": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "Radboud Scholarship Programme 2027-2028",
+   "provider": "Radboud University",
+   "destination": "Netherlands",
+   "level": "Master's",
+   "funding": "Tuition reduced to EUR 2,771 + visa & insurance",
+   "eligible": "Non-EU/EEA graduates worldwide",
+   "deadline": "2027-01-31",
+   "deadline_note": "Complete file by 14 Feb 2027",
+   "verified_on": "2026-12-17"
+  },
+  {
+   "date": "2026-12-17",
+   "title": "AIT Scholarships (August 2027 Intake)",
+   "provider": "Asian Institute of Technology",
+   "destination": "Thailand",
+   "level": "Master's & PhD",
+   "funding": "Tuition fee credit scholarship",
+   "eligible": "All nationalities (4-year Bachelor's)",
+   "deadline": "2027-07-15",
+   "deadline_note": "August 2027 intake deadline",
+   "verified_on": "2026-12-17"
+  },
+  {
    "date": "2026-12-16",
    "title": "GroundwatCh Erasmus Mundus Master 2027-2029",
    "provider": "IST Lisbon, IHE Delft & TU Dresden",
