@@ -3,6 +3,54 @@
  "channel": "https://whatsapp.com/channel/0029VbDYQnI6BIEkiEFVW30o",
  "posts": [
   {
+   "date": "2026-12-18",
+   "title": "Europubhealth+ Erasmus Mundus Master 2027-2029",
+   "provider": "EHESP, UCD, Granada, Liege & Partners",
+   "destination": "France, Ireland, Spain, UK & EU",
+   "level": "Master's",
+   "funding": "Full tuition + EUR 1,400/month + insurance",
+   "eligible": "All nationalities (180 ECTS Bachelor's)",
+   "deadline": "2027-01-08",
+   "deadline_note": "Closes 13:00 CET (EMJM)",
+   "verified_on": "2026-12-18"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "EESIC Erasmus Mundus Master 2027-2029",
+   "provider": "IST Lisbon, UPV Valencia & UniTrento",
+   "destination": "Portugal, Spain & Italy",
+   "level": "Master's",
+   "funding": "Full tuition + EUR 1,400/month (24m)",
+   "eligible": "Civil or environmental eng. graduates",
+   "deadline": "2027-01-18",
+   "deadline_note": "Refs due 20 Jan 2027",
+   "verified_on": "2026-12-18"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "i-MESC Erasmus Mundus Master 2027-2029",
+   "provider": "UPJV Amiens & European Partners",
+   "destination": "France, Poland, Spain & Slovenia",
+   "level": "Master's",
+   "funding": "Full fee waiver + EUR 1,400/month",
+   "eligible": "All nationalities (180 ECTS BSc)",
+   "deadline": "2027-01-26",
+   "deadline_note": "12:00 Paris time (indicative)",
+   "verified_on": "2026-12-18"
+  },
+  {
+   "date": "2026-12-18",
+   "title": "IMSOGLO Erasmus Mundus Master 2027-2029",
+   "provider": "Ghent, BOKU, Gottingen & Aarhus",
+   "destination": "Belgium, Austria, Germany & Denmark",
+   "level": "Master's",
+   "funding": "Full tuition + EUR 1,400/month + insurance",
+   "eligible": "All nationalities worldwide",
+   "deadline": "2027-02-28",
+   "deadline_note": "EMJM scholarship deadline",
+   "verified_on": "2026-12-18"
+  },
+  {
    "date": "2026-12-17",
    "title": "CAS-ANSO Scholarship 2027",
    "provider": "CAS, ANSO, USTC & UCAS",
