@@ -3,6 +3,54 @@
  "channel": "https://whatsapp.com/channel/0029VbDYQnI6BIEkiEFVW30o",
  "posts": [
   {
+   "date": "2026-12-21",
+   "title": "IMSISS Erasmus Mundus Master 2027-2029",
+   "provider": "University of Glasgow & partners",
+   "destination": "UK, Ireland, Czechia, Italy, Serbia",
+   "level": "Master's",
+   "funding": "Tuition, insurance, EUR 1,400/month stipend",
+   "eligible": "All nationalities; Region 9 included",
+   "deadline": "2027-01-07",
+   "deadline_note": "13:00 UK time; 20 extra awards",
+   "verified_on": "2026-12-21"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "EDISS Erasmus Mundus Master 2027-2029",
+   "provider": "Abo Akademi University & partners",
+   "destination": "Finland, Sweden, Italy, Spain",
+   "level": "Master's",
+   "funding": "Full tuition waiver, EUR 1,400/month",
+   "eligible": "All nationalities; CS/SE Bachelor's degree",
+   "deadline": "2027-01-12",
+   "deadline_note": "15:00 Helsinki time",
+   "verified_on": "2026-12-21"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "Euroculture Erasmus Mundus Master 2027-2029",
+   "provider": "Euroculture Consortium",
+   "destination": "Netherlands, France, Sweden, Italy, Poland, Germany",
+   "level": "Master's",
+   "funding": "Full tuition, insurance, EUR 1,400/month",
+   "eligible": "All nationalities; degree completed",
+   "deadline": "2027-01-15",
+   "deadline_note": "Results end of March 2027",
+   "verified_on": "2026-12-21"
+  },
+  {
+   "date": "2026-12-21",
+   "title": "SMACCs Erasmus Mundus Master 2027-2029",
+   "provider": "SMACCs Consortium (UMONS & partners)",
+   "destination": "Belgium, Greece, Spain, Finland",
+   "level": "Master's",
+   "funding": "Full tuition waiver, EUR 1,400/month",
+   "eligible": "All nationalities; engineering/science degree",
+   "deadline": "2027-02-01",
+   "deadline_note": "Edition 4; results 9 May 2027",
+   "verified_on": "2026-12-21"
+  },
+  {
    "date": "2026-12-20",
    "title": "SI Scholarship for Global Professionals 2027-2028",
    "provider": "Swedish Institute (SI)",
