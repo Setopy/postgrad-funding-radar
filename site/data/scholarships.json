@@ -3,6 +3,66 @@
  "channel": "https://whatsapp.com/channel/0029VbDYQnI6BIEkiEFVW30o",
  "posts": [
   {
+   "date": "2026-12-22",
+   "title": "Oxford Postdoc in Catalytic Chemistry (190323)",
+   "provider": "University of Oxford",
+   "destination": "United Kingdom",
+   "level": "Postdoctoral",
+   "funding": "GBP 40,178-48,700/yr; 2-year contract",
+   "eligible": "PhD in Chemistry or related field",
+   "deadline": "2027-01-11",
+   "deadline_note": "12:00 UK time; Ref 190323",
+   "verified_on": "2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "PolyU Postdoc in Wearable Health Tech (261215011)",
+   "provider": "Hong Kong Polytechnic University",
+   "destination": "Hong Kong",
+   "level": "Postdoctoral",
+   "funding": "Competitive remuneration; 6-month contract",
+   "eligible": "PhD within 5 years; simulation skills",
+   "deadline": "2027-01-12",
+   "deadline_note": "Ref 261215011; Fashion & Textiles",
+   "verified_on": "2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Helsinki Postdoc in AI Legal Status (CAISLA)",
+   "provider": "University of Helsinki",
+   "destination": "Finland",
+   "level": "Postdoctoral",
+   "funding": "Salaried 3-year contract (2 roles)",
+   "eligible": "PhD/doctoral in law or philosophy",
+   "deadline": "2027-01-17",
+   "deadline_note": "CAISLA; starts May 2027",
+   "verified_on": "2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Liverpool Postdoc in History (119833)",
+   "provider": "University of Liverpool",
+   "destination": "United Kingdom",
+   "level": "Postdoctoral",
+   "funding": "GBP 40,704-46,970/yr; 2-year contract",
+   "eligible": "PhD in History or awaiting award",
+   "deadline": "2027-01-25",
+   "deadline_note": "23:30 UK time; Ref 119833",
+   "verified_on": "2026-12-22"
+  },
+  {
+   "date": "2026-12-22",
+   "title": "Birkbeck Postdoc in Drug-Resistant TB (624454)",
+   "provider": "Birkbeck, University of London",
+   "destination": "United Kingdom",
+   "level": "Postdoctoral",
+   "funding": "GBP 45,132-51,387/yr; 6-month contract",
+   "eligible": "All backgrounds; TB/AMR research",
+   "deadline": "2027-01-29",
+   "deadline_note": "Ref 624454; interviews 17 Feb",
+   "verified_on": "2026-12-22"
+  },
+  {
    "date": "2026-12-21",
    "title": "IMSISS Erasmus Mundus Master 2027-2029",
    "provider": "University of Glasgow & partners",
