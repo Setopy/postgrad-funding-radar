@@ -3,6 +3,54 @@
  "channel": "https://whatsapp.com/channel/0029VbDYQnI6BIEkiEFVW30o",
  "posts": [
   {
+   "date": "2026-12-24",
+   "title": "University of Galway PhD Scholarships 2027",
+   "provider": "University of Galway",
+   "destination": "Ireland",
+   "level": "PhD (4 years)",
+   "funding": "Tuition, EUR 25k/yr stipend, EUR 5k/yr research",
+   "eligible": "All nationalities; Honours or Master's",
+   "deadline": "2027-01-08",
+   "deadline_note": "EOI 8 Jan; final 5 Feb 2027",
+   "verified_on": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "DGIST Undergraduate Scholarship 2027",
+   "provider": "DGIST",
+   "destination": "South Korea",
+   "level": "Bachelor's",
+   "funding": "Full tuition waiver plus monthly stipend",
+   "eligible": "All international nationalities",
+   "deadline": "2027-01-28",
+   "deadline_note": "Results 11 May 2027",
+   "verified_on": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "KTH Scholarship 2027",
+   "provider": "KTH Royal Institute of Technology",
+   "destination": "Sweden",
+   "level": "Master's (2 years)",
+   "funding": "Full tuition waiver (no living costs)",
+   "eligible": "Non-EU/EEA; KTH first priority",
+   "deadline": "2027-01-15",
+   "deadline_note": "Docs due 1 Feb; results 1 Apr",
+   "verified_on": "2026-12-24"
+  },
+  {
+   "date": "2026-12-24",
+   "title": "Aalto Excellence Scholarship 2027",
+   "provider": "Aalto University",
+   "destination": "Finland",
+   "level": "Master's and Bachelor's",
+   "funding": "100% tuition fee waiver (no stipend)",
+   "eligible": "Non-EU/EEA fee-paying students",
+   "deadline": "2027-01-05",
+   "deadline_note": "Master's 5 Jan; BA 7-22 Jan",
+   "verified_on": "2026-12-24"
+  },
+  {
    "date": "2026-12-23",
    "title": "TELME Erasmus Mundus Master (2027-2029)",
    "provider": "Universite Rennes 2 & 4 Partner Universities",
