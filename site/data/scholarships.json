@@ -3,6 +3,30 @@
  "channel": "https://whatsapp.com/channel/0029VbDYQnI6BIEkiEFVW30o",
  "posts": [
   {
+   "date": "2026-12-26",
+   "title": "Aarhus University LINK-ED Postdoc",
+   "provider": "Aarhus University (DPU)",
+   "destination": "Denmark",
+   "level": "Postdoctoral",
+   "funding": "Full-time salary, relocation, 30 months",
+   "eligible": "PhD in education, econ, stats, psych",
+   "deadline": "2027-01-22",
+   "deadline_note": "23:59 CET; Job ID 176240",
+   "verified_on": "2026-12-26"
+  },
+  {
+   "date": "2026-12-26",
+   "title": "NUS MBI Chan Lab Postdoc",
+   "provider": "National University of Singapore",
+   "destination": "Singapore",
+   "level": "Postdoctoral",
+   "funding": "Full-time salaried fellow with benefits",
+   "eligible": "PhD or final-stage, life sci/biophysics",
+   "deadline": "2027-01-15",
+   "deadline_note": "Open call; fixed closing date",
+   "verified_on": "2026-12-26"
+  },
+  {
    "date": "2026-12-25",
    "title": "EACH Erasmus Mundus Joint Master 2027-2029",
    "provider": "University of Tartu & Consortium",
