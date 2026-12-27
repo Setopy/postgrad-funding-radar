@@ -3,6 +3,42 @@
  "channel": "https://whatsapp.com/channel/0029VbDYQnI6BIEkiEFVW30o",
  "posts": [
   {
+   "date": "2026-12-27",
+   "title": "SI Pioneering Women in STEM 2027",
+   "provider": "Swedish Institute",
+   "destination": "Sweden",
+   "level": "Master's (STEM)",
+   "funding": "Full tuition, SEK 12k/mo, SEK 15k travel",
+   "eligible": "Women, 10 countries incl. Nigeria; 3,000 hrs work",
+   "deadline": "2027-01-15",
+   "deadline_note": "SI portal opens 8-24 Feb",
+   "verified_on": "2026-12-27"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "TIGP PhD Fellowship 2027",
+   "provider": "Academia Sinica",
+   "destination": "Taiwan",
+   "level": "PhD (English-taught)",
+   "funding": "NT$40k/mo tax-free, tuition subsidy",
+   "eligible": "All nationalities; BS or MS degree",
+   "deadline": "2027-02-01",
+   "deadline_note": "Taiwan time; no application fee",
+   "verified_on": "2026-12-27"
+  },
+  {
+   "date": "2026-12-27",
+   "title": "University of Twente Scholarship 2027",
+   "provider": "University of Twente",
+   "destination": "Netherlands",
+   "level": "Master's (MSc)",
+   "funding": "EUR 3,000-22,000/yr (partial)",
+   "eligible": "Non-EU/EEA incl. Nigeria; top 5-10%",
+   "deadline": "2027-04-01",
+   "deadline_note": "16:00 CET; admission letter first",
+   "verified_on": "2026-12-27"
+  },
+  {
    "date": "2026-12-26",
    "title": "Aarhus University LINK-ED Postdoc",
    "provider": "Aarhus University (DPU)",
